@@ -1,0 +1,1 @@
+int searchchar(char arr[], int size, char target);
