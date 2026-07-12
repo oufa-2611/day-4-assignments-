@@ -1,0 +1,1 @@
+int sumMainDiagonal(int matrix[3][3]);

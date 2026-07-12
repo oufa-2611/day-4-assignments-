@@ -1,0 +1,1 @@
+void processBuffer(char *buffer, size_t size);

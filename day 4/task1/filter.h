@@ -1,0 +1,1 @@
+void applyFilter(int arr[], int filteredArr[], int size);
