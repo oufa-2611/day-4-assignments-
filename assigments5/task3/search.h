@@ -1,0 +1,1 @@
+void searchElement(int *ptr, int target);

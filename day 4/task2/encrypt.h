@@ -1,0 +1,1 @@
+void encryptMessage(char message[], int key);
